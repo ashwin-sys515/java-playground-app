@@ -1,0 +1,6 @@
+{
+  "name": "JavaLab AI",
+  "description": "A premium Java learning PWA-like Android app with a built-in playground and AI companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
